@@ -35,7 +35,7 @@ public class AuthController {
         }
 
         String email = request.email().trim().toLowerCase(Locale.ROOT);
-        String password = <SECRET>();
+        String password = request.password();
 
         if (!email.matches("^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$")) {
             return ResponseEntity.badRequest().body("Bitte gib eine gültige E-Mail-Adresse ein.");
